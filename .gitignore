@@ -1,0 +1,8 @@
+/build
+/dist
+/log
+/*.log
+/*.spec
+.env
+.env.local
+__pycache__/*

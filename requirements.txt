@@ -1,0 +1,5 @@
+solana
+solders
+base58
+httpx
+python-dotenv
